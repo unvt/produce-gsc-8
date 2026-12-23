@@ -1,6 +1,6 @@
 {
   "name": "produce-gsc-8",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "produce-gsc version 8 - For the production env",
   "main": "",
   "scripts": {
@@ -14,19 +14,17 @@
   "author": "",
   "license": "Unlicense",
   "dependencies": {
-    "@mapbox/geojson-area": "^0.2.2",
-    "@mapbox/tilebelt": "^2.0.2",
-    "better-queue": "^3.8.10",
-    "byline": "^5.0.0",
+    "@mapbox/geojson-area": "^0.3.0",
+    "@mapbox/tilebelt": "^2.0.3",
+    "better-queue": "^3.8.12",
     "cli-spinner": "^0.2.10",
-    "config": "^3.3.7",
+    "config": "^5.0.1",
     "hh-mm-ss": "^1.2.0",
     "hjson": "^3.2.2",
-    "json-text-sequence": "^3.0.1",
-    "pg": "^8.20.0",
-    "pg-cursor": "^2.19.0",
+    "pg": "^8.23.1",
+    "pg-cursor": "^2.22.1",
     "prettysize": "^2.0.0",
-    "winston": "^3.4.0",
+    "winston": "^3.19.0",
     "winston-daily-rotate-file": "^5.0.0"
   }
 }
